@@ -1,0 +1,34 @@
+/* ASHFALL BOMBER page shell: one full-window canvas, dusk backdrop. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #1a0f14;
+  overflow: hidden;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+}
+#stage {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(120% 90% at 50% 110%, #5a2418 0%, #2b1420 55%, #150a12 100%);
+}
+#game {
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: min(100vh, calc(100vw * 9 / 16));
+  display: block;
+  background: #241019;
+  box-shadow: 0 0 60px rgba(255, 110, 40, 0.25);
+  cursor: crosshair;
+}
+#fallback {
+  position: absolute;
+  color: #ffd9a8;
+  font-size: 15px;
+  pointer-events: none;
+  opacity: 0;
+}
+</style>
